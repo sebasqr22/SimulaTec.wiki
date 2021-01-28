@@ -1,5 +1,10 @@
 ### Diagrama de Clases:
 
+* 
+* 
+* 
+
+
 ## Grafo y nodo
 
 ![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/main.png)
