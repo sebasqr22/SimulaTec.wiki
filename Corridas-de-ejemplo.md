@@ -14,9 +14,16 @@ Esta es la forma de abrir un archivo ya guardado con anterioridad. Para esto sol
 
 ### **Archivo abierto en modo diseño**
 ![Modo diseño completo](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/dise%C3%B1o%20completo.png)
-Una vez se abre un proyecto guardado, el programa vuelve a dibujar lo guardado y se muestra la pantalla de modo diseño. Aquí se puede observar que la equis mostrada en la imagen 2 ahora cambió por un _check_ verde, que indica que se ha guardado la versión más reciente del proyecto. Si se hacen nuevos cambios volvería a cambiar a una equis indicandole al usuario que se debe guardar el proyecto. También, como el archivo ya fue guardado antes, se puede observar el nombre del mismo en la parte superior, siendo en este caso "Prueba #4". Aquí se puede ver también como se dibujaría un posible plano en esta aplicación.
+Una vez se abre un proyecto guardado, el programa vuelve a dibujar lo guardado y se muestra la pantalla de modo diseño. Aquí se puede observar que la equis mostrada en la imagen 2 ahora cambió por un _check_ verde, que indica que se ha guardado la versión más reciente del proyecto. Si se hacen nuevos cambios volvería a cambiar a una equis indicandole al usuario que se debe guardar el proyecto. También, como el archivo ya fue guardado antes, se puede observar el nombre del mismo en la parte superior, siendo en este caso "Prueba #4". Aquí se puede ver también como se dibujaría un posible plano en esta aplicación. En la parte inferior se observa algunos botones que son: cambiar nombre, cambiar valor, conectar y borrar, que son acciones que se pueden realizar con cualquier objeto menos el cableado.
 
+### **Ordenamiento Ascendente del modo Simulación:**
 ![Ordenamiento Ascendente](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/ascendente.png)
+Esta pantalla pertenece al modo simulación de la aplicación. Esto quiere decir que el programa simulará que existe un paso de corriente por el circuito elaborado. Del lado derecho se puede observar dos flechas, una apuntando hacia arriba y otra hacia abajo. Al precionar sobre la flecha hacia arriba, el programa ordenará el nombre de las resistencias ascedentemente utilizando el algoritmo _Insertion Sort_.
+
+### **Ordenamiento Descendente del modo Simulación:**
 ![Ordenamiento Descendente](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/descendente.png)
+Aquí se hizo _click_ sobre la flecha mirando hacia arriba. Aquí el nombre de las resistencias se ordena de forma descendente, utilizando el algoritmo de _Quick Sort_.
+
+### **Aplicación del algoritmo de Dijsktra:**
 ![Algoritmo de Dijskstra](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/dijkstra.png)
-# 
+Este algoritmo se utiliza para conocer el camino de menor tensión. En el caso de archivo "Prueba #4", se comprobó el camino de menor ensión desde el nodo A hasta el C. En la parte superior central, se observa que este camino consta derecorrer el nodo A, luego el B y por último el C; dando como resultado un peso de 200. También en letra azul se puede mostrar el valor de la corriente eléctrica que pasa por un nodo.
