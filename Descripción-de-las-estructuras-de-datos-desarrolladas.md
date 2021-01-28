@@ -26,4 +26,37 @@ Por ejemplo el siguiente grafo se puede reprentar graficamente se la siguiente m
 ![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/unknown.png)
 
 
+Ahora teniendo esto en cuenta, ahora nos enfocaremos en como se agregan nodos y como se modifican:
 
+Se creo una clase Graph la cual se encarga de manereja la funcionalidad del grafo.
+
+`class Graph:
+    def __init__(self):
+        self.v = {}
+        self.size = 0
+        self.i = 1`
+
+
+Esta clase tiene 2 métodos principales: add_Vertex y add_Edge
+
+## add_Vertex
+
+Este método se encarga de insertas nuevos nodos al grafo.
+
+`def add_Vertex(self, name):
+        self.v[name] = {}
+        self.size += 1`
+
+
+## add_Edge
+
+Este método se encarga de conectar dos nodos utilizando la resistencia como el peso de la conexión dirigida. También revisa si el nodo que se quiere añadir ya tiene una conexión con el nodo selccionado, por lo que este le cambia el nombre añadiendole un contador. Esto se debe a que en un diccionario so se puede tener dos keys iguales entonces por eso de debe variar el nombre en el caso de que tenga 2 conexiones con el mismo nodos
+
+` def add_Edge(self, frm, to, res):
+        if to in self.v[frm]:
+            to = str(to) + str(self.i)
+            self.i += 1
+            self.add_Vertex(to)
+
+        self.v[frm].update({to: res.get_Res()})
+        `
