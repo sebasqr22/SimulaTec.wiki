@@ -9,7 +9,7 @@ La manera en que se implementó el grafo fue utilizando el diccionario de python
 
 ```{'a':{'b':10,'c':70}, 'b':{'d':20,'c':90},'c':{'d':5,'a':40}, 'd':{}}``` 
 
-Utilizando este ejemplo de grafo vamos a explicar como se comporta el diccionario. Cada string  antes de ":" ,como el 'a' o 'b', se demoniman keys. Funcionan muy parecidos a los index de as listas, donde estas se utilizan para poder accesar al elemento que se encuentra en esa posición. Por ejemplo si llamo a ese grafo "G", puedo accesar el elemento en la posición 'c' de la siguiente manera:
+Utilizando este ejemplo de grafo vamos a explicar como se comporta el diccionario. Cada string  antes de ":" ,como el 'a' o 'b', se denominan keys. Funcionan muy parecidos a los index de las listas, donde estas se utilizan para poder accesar al elemento que se encuentra en esa posición. Por ejemplo si llamo a ese grafo "G", puedo accesar el elemento en la posición 'c' de la siguiente manera:
 
 ```
 Input:
@@ -20,7 +20,7 @@ print(G['c'])
 Output:
 {'d':5,'a':40}
 ```
-En nuestro caso cada key del diccionario representa un nodo del grafo y elementos que estos contienen representan la lista de adjacencia de ese nodo con los demas nodos del grafo.
+En nuestro caso, cada key del diccionario representa un nodo del grafo y elementos que estos contienen representan la lista de adjacencia de ese nodo con los demas nodos del grafo.
 
 Por ejemplo el siguiente grafo se puede reprentar graficamente se la siguiente manera:
 
@@ -57,7 +57,7 @@ def add_Vertex(self, name):
 
 ## add_Edge
 
-Este método se encarga de conectar dos nodos utilizando la resistencia como el peso de la conexión dirigida. También revisa si el nodo que se quiere añadir ya tiene una conexión con el nodo selccionado, por lo que este le cambia el nombre añadiendole un contador. Esto se debe a que en un diccionario so se puede tener dos keys iguales entonces por eso de debe variar el nombre en el caso de que tenga 2 conexiones con el mismo nodos
+Este método se encarga de conectar dos nodos utilizando la resistencia como el peso de la conexión dirigida. También revisa si el nodo que se quiere añadir ya tiene una conexión con el nodo selccionado, por lo que este le cambia el nombre añadiendole un contador. Esto se debe a que en un diccionario solo se puede tener dos keys iguales entonces por eso de debe variar el nombre en el caso de que tenga 2 conexiones con el mismo nodos
 
 ``` 
 def add_Edge(self, frm, to, res):
@@ -68,4 +68,4 @@ def add_Edge(self, frm, to, res):
             self.v[frm].update({to: res.get_Res()})
 ```
 
-Utilizando esta clase pudimos realizar las acciones necesarias para poder formar los circuitos y como se explicara en otra sección el algoritmo de dijsktra.
+Utilizando esta clase pudimos realizar las acciones necesarias para poder formar los circuitos y como se explicara en otra sección el algoritmo de dijkstra.
