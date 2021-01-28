@@ -1,1 +1,7 @@
 ![Menu de la aplicación](https://raw.githubusercontent.com/sebasqr22/SimulaTec/main/Corridas%20de%20Ejemplo/menu.png)
+![Modo Simulación Vació](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/simulacion%20vacio.png)
+![Abriendo Proyecto Guardado](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/meu%20abriendo.png)
+![Modo simulación completo](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/simulacion%20completo.png)
+![Ordenamiento Ascendente](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/ascendente.png)
+![Ordenamiento Descendente](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/descendente.png)
+![Algoritmo de Dijskstra](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/dijkstra.png)
