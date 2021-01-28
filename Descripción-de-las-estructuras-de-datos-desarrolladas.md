@@ -67,3 +67,5 @@ def add_Edge(self, frm, to, res):
             self.add_Vertex(to)
             self.v[frm].update({to: res.get_Res()})
 ```
+
+Utilizando esta clase pudimos realizar las acciones necesarias para poder formar los circuitos y como se explicara en otra sección el algoritmo de dijsktra.
