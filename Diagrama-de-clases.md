@@ -1,10 +1,13 @@
 ### Diagrama de Clases:
 
 Grafo y nodo
+
 ![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/main.png)
 
 Sprites 
+
 ![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/Sprites%20.png)
 
 Elementos y botones
+
 ![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/Element.png)
