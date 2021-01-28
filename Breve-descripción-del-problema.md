@@ -1,1 +1,1 @@
-Welcome to the SimulaTec wiki!
+Kenichi
