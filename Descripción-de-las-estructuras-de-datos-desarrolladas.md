@@ -21,7 +21,9 @@ En nuestro caso cada key del diccionario representa un nodo del grafo y elemento
 
 Por ejemplo el siguiente grafo se puede reprentar graficamente se la siguiente manera:
 
-`{'a':{'b':100,'c':200},'b':{},'c':{},'d':{}}`
+`{'a':{'b':100,'c':200},'b':{'c':300},'c':{'d':400},'d':{}}`
+
+![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/unknown.png)
 
 
 
