@@ -10,7 +10,7 @@ Este es el modo diseño apenas se abre la opción de crear un nuevo. Aquí es po
 
 ### **Abrir proyecto guardado:**
 ![Abriendo Proyecto Guardado](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/meu%20abriendo.png)
-Esta es la forma de abrir un archivo ya guardado con anterioridad. Para esto solo se presiona con el botón derecho del _mouse_ sobre el botón y automaticamente se volverá a cargar el proyecto. También si se presiona el click izquierdo del _mouse_, aparece un _messagebox _ preguntando si se desea borrar el archivo.
+Esta es la forma de abrir un archivo ya guardado con anterioridad. Para esto solo se presiona con el botón derecho del _mouse_ sobre el botón y automaticamente se volverá a cargar el proyecto. También si se presiona el click izquierdo del _mouse_, aparece un _messagebox_ preguntando si se desea borrar el archivo.
 
 ### **Archivo abierto en modo diseño**
 ![Modo diseño completo](https://github.com/sebasqr22/SimulaTec/blob/main/Corridas%20de%20Ejemplo/dise%C3%B1o%20completo.png)
