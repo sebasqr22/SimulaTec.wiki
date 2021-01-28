@@ -12,10 +12,16 @@ La manera en que se implementó el grafo fue utilizando el diccionario de python
 Utilizando este ejemplo de grafo vamos a explicar como se comporta el diccionario. Cada string  antes de ":" ,como el 'a' o 'b', se demoniman keys. Funcionan muy parecidos a los index de as listas, donde estas se utilizan para poder accesar al elemento que se encuentra en esa posición. Por ejemplo si llamo a ese grafo "G", puedo accesar el elemento en la posición 'c' de la siguiente manera:
 
 `Input:
-
 print(G['c'])`
 
 `Output:
-
 {'d':5,'a':40}
 `
+En nuestro caso cada key del diccionario representa un nodo del grafo y elementos que estos contienen representan la lista de adjacencia de ese nodo con los demas nodos del grafo.
+
+Por ejemplo el siguiente grafo se puede reprentar graficamente se la siguiente manera:
+
+`{'a':{'b':100,'c':200},'b':{},'c':{},'d':{}}`
+
+
+
