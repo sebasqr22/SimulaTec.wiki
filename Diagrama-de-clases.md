@@ -1,7 +1,7 @@
 ### Diagrama de Clases:
 
 * [Grafo y nodo](https://github.com/sebasqr22/SimulaTec/wiki/Diagrama-de-clases#grafo-y-nodo)
-* 
+* [Sprites y cables](https://github.com/sebasqr22/SimulaTec/wiki/Diagrama-de-clases#sprites-y-cables)
 * 
 
 
