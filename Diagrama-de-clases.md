@@ -16,3 +16,6 @@
 ## Elementos y botones
 
 ![](https://github.com/sebasqr22/SimulaTec/blob/main/UML%20Diagrams/Element.png)
+
+
+[Subir](https://github.com/sebasqr22/SimulaTec/wiki/Diagrama-de-clases#diagrama-de-clases)
