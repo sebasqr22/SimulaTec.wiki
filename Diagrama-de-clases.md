@@ -1,6 +1,6 @@
 ### Diagrama de Clases:
 
-* 
+* [Grafo y nodo](https://github.com/sebasqr22/SimulaTec/wiki/Diagrama-de-clases#grafo-y-nodo)
 * 
 * 
 
