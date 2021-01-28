@@ -45,7 +45,8 @@ Este método se encarga de insertas nuevos nodos al grafo.
 
 `def add_Vertex(self, name):
         self.v[name] = {}
-        self.size += 1`
+        self.size += 1
+`
 
 
 ## add_Edge
@@ -57,6 +58,5 @@ Este método se encarga de conectar dos nodos utilizando la resistencia como el 
             to = str(to) + str(self.i)
             self.i += 1
             self.add_Vertex(to)
-
         self.v[frm].update({to: res.get_Res()})
         `
