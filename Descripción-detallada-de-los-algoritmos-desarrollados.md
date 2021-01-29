@@ -55,3 +55,5 @@ if shortest_distance[goal] != infinity:
 
     return (shortest_distance[goal],path)
 ```
+
+##QuickSort
