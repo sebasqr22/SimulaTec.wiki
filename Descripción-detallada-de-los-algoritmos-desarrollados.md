@@ -78,6 +78,13 @@ def QuickSort(array): #Descending
 ```
 Luego, se vuelve a llamar QuickSort recursivamente, con las listas que se construyeron, para volver a hacer comparaciones entre ellos, nuevamente dividiendolos en sublistas, hasta que se llegue a un punto donde la lista de entrada tiene exactamente 1 elemento, y se devuelve el elemento. Una vez devuelto, estos se unen en una lista final y como están en orden de mayor a menor, la lista queda con los elementos de la lista original pero ordenados de mayor a menor. 
 
+```
+return QuickSort(major) + equal + QuickSort(minor)
+        
+        else:
+            return array
+```
+
 Para el caso de letras, las comparaciones de mayor y menor funcionan, siendo un elemento menor conforme más cerca esté al inicio del alfabeto.
 El caso entre letras mayúsculas y minúsculas, la minúscula se considera mayor
 ## InsertionSort:
