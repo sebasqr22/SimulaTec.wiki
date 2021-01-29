@@ -1,1 +1,5 @@
-Kenichi
+   La idea de este proyecto era crear un programa implementado en Python que fuera capaz de simular circuitos electrónicos resistivos, los cuales son circuitos cuyos elementos pueden ser resistencias o fuentes de poder, que pudieran tener configuraciones en serie, paralelo o una combinación de ambas configuraciones. 
+
+   El programa cuenta con un modo diseño, el cual le da al usuario las herramientas necesarias para la creación de un circuito, y tiene un modo simulación, el cual simula el comportamiento que tendría el circuito en una situación real. Finalmente, se puede guardar circuitos que uno ya haya construido, y cargarlos cuando sea, para editarlos o simularlos después. 
+
+   Adicionalmente, en modo simulación, están las opciones de ordenar los nombres de las resistencias en orden descendiente alfabéticamente por medio de un QuickSort y en orden ascendente por medio de InsertionSort. También, se puede elegir dos nodos cualesquiera que pertenezcan al circuito, y aplicarles el algoritmo de Dijkstra para obtener la ruta de menor tensión entre esos nodos y el valor de esa tensión.
