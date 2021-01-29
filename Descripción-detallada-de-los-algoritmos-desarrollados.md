@@ -57,7 +57,28 @@ if shortest_distance[goal] != infinity:
 ```
 
 ## QuickSort:
-test
+El quicksort en este proyecto fue utilizado para ordenar los nombres de las resistencias en orden alfabético descendiente. Parte de la creación de 3 listas vacías, y crea un pivote el cual es el primer elemento de la lista de entrada. Luego este algoritmo va a comparar cada elemento de la lista con el primer elemento, y dependiente de que si un elemento es mayor, menor o igual al primer elemento de la lista, y lo añade a la lista respectiva. 
 
+```
+def QuickSort(array): #Descending
+        minor = []
+        equal = []
+        major = []
+
+        if len(array) > 1:
+            pivote = array[0]
+
+            for i in array:
+                if i > pivote:
+                    major.append(i)
+                if i == pivote:
+                    equal.append(i)
+                if i < pivote:
+                    minor.append(i)
+```
+Luego, se vuelve a llamar QuickSort recursivamente, con las listas que se construyeron, para volver a hacer comparaciones entre ellos, nuevamente dividiendolos en sublistas, hasta que se llegue a un punto donde la lista de entrada tiene exactamente 1 elemento, y se devuelve el elemento. Una vez devuelto, estos se unen en una lista final y como están en orden de mayor a menor, la lista queda con los elementos de la lista original pero ordenados de mayor a menor. 
+
+Para el caso de letras, las comparaciones de mayor y menor funcionan, siendo un elemento mayor conforme más cerca esté al inicio del alfabeto.
+El caso entre letras mayúsculas y minúsculas, la minúscula se considera menor
 ## InsertionSort:
 test
