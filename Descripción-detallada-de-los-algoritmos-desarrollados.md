@@ -78,7 +78,24 @@ def QuickSort(array): #Descending
 ```
 Luego, se vuelve a llamar QuickSort recursivamente, con las listas que se construyeron, para volver a hacer comparaciones entre ellos, nuevamente dividiendolos en sublistas, hasta que se llegue a un punto donde la lista de entrada tiene exactamente 1 elemento, y se devuelve el elemento. Una vez devuelto, estos se unen en una lista final y como están en orden de mayor a menor, la lista queda con los elementos de la lista original pero ordenados de mayor a menor. 
 
-Para el caso de letras, las comparaciones de mayor y menor funcionan, siendo un elemento mayor conforme más cerca esté al inicio del alfabeto.
-El caso entre letras mayúsculas y minúsculas, la minúscula se considera menor
+Para el caso de letras, las comparaciones de mayor y menor funcionan, siendo un elemento menor conforme más cerca esté al inicio del alfabeto.
+El caso entre letras mayúsculas y minúsculas, la minúscula se considera mayor
 ## InsertionSort:
-test
+El insertion sort funciona ordenando los elementos en un orden ascendente, donde se agarra un elemento de la lista, y se mueve progresivamente hacia el inicio de la lista hasta que se encuentre un elemento que sea menor que el elemento que se esté trabajando. Una vez encontrado un elemento menor, se deja el elemento ahí y se agarra el siguiente elemento que no se haya movido. Este proceso se repite hasta que todos los elementos estén ordenados de manera ascendente, o en el caso de letras, partiendo de las letras iniciales del alfabeto hasta las letras finales del alfabeto, y entre minúsculas y mayúsculas, la minúscula nuevamente se considera como mayor.
+
+```
+def InsertionSort(array):
+        length = len(array)
+
+        for i in range(1, length):
+            value = array[i]
+            pos = i
+
+            while pos > 0 and array[pos-1] > value:
+                array[pos] = array[pos-1]
+                pos -= 1
+
+            array[pos] = value
+
+        return array
+```
