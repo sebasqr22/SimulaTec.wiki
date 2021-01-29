@@ -1,1 +1,6 @@
-Quesada
+* ### Algoritmo de Dijkstra
+Este sin duda fue uno de los retos más importantes para la realización de este programa. Si se necesitara solamente la función y trabajar con ella en consola, hubiese sido mucho más sencillo; sin embargo, la realmente difícil fue hallar la forma de mezclar la parte visual con el código como tal. Esto se refiere a la lógica de construcción del diccionario, concordase con los parámetros de entrada de la función Dijkstra. 
+
+
+* ### Algoritmos de ordenamiento
+Como se mencionó en las secciones anteriores, se utilizó los algoritmos de ordenamiento _"Selection Sort"_ y _"Quick Sort"_. Estos se implementaron originalmente para forma numérica, con el fin de lograr enterderlos a la perfección. A la hora de pasar a ordenar _strings_, no se sabía la forma correcta de implementarlo. La solución que se intentó elaborar fue convertir cada letra a números y utilizar lo originalmente hecho. Esto llevo a no poder encontrar una solución real; no obstante, al investigar se descubrió que el mismo algoritmo para números servía también para _strings_.
